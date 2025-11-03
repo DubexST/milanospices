@@ -1,0 +1,52 @@
+/* Social Media Links */
+.social-links a {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+    color: var(--bs-primary) !important;
+}
+
+/* Share Buttons */
+.share-buttons .btn {
+    transition: all 0.3s ease;
+}
+
+.share-buttons .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Newsletter Form */
+#newsletterForm .input-group {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#newsletterForm input {
+    border: none;
+    padding: 10px 15px;
+}
+
+#newsletterForm button {
+    padding: 10px 20px;
+    font-weight: 500;
+}
+
+/* Footer Social Section */
+.footer-social {
+    padding: 1rem 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .social-links a {
+        margin-bottom: 10px;
+    }
+    
+    .share-buttons .btn {
+        margin-bottom: 10px;
+        width: 100%;
+    }
+}

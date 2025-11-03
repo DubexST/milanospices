@@ -1,0 +1,108 @@
+/* Contact Page Styles */
+.contact-section {
+    background-color: #f8f9fa;
+    min-height: 80vh;
+    padding-top: 2rem;
+}
+
+.contact-info-card, .contact-form-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2rem;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.contact-info-card:hover, .contact-form-card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    background: #f8f9fa;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #1a237e;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover .contact-icon {
+    background: #1a237e;
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.contact-details h4 {
+    font-size: 1.1rem;
+    color: #1a237e;
+    margin-bottom: 0.3rem;
+}
+
+.contact-details a, .contact-details p {
+    color: #666;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: #1a237e;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: #f8f9fa;
+    border-radius: 50%;
+    color: #1a237e;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: #1a237e;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.contact-form .form-control {
+    border: 2px solid #e0e0e0;
+    padding: 0.8rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    border-color: #1a237e;
+    box-shadow: 0 0 0 0.2rem rgba(26, 35, 126, 0.1);
+}
+
+.send-message-btn {
+    background: linear-gradient(45deg, #1a237e, #303f9f);
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.send-message-btn:hover {
+    background: linear-gradient(45deg, #303f9f, #1a237e);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(26, 35, 126, 0.2);
+}

@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#007bff">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- Security Headers -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: 'unsafe-inline' 'unsafe-eval';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    
+    <!-- PWA Support -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#007bff">
+    <link rel="apple-touch-icon" href="/images/icon-192x192.png">
+    
+    <title>Milano Spices - Premium Natural Spices in Onitsha, Nigeria</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Milano Spices offers premium quality natural spices and seasonings in Onitsha. Discover our handcrafted collection of authentic Nigerian spices for perfect flavoring.">
+    <meta name="keywords" content="spices, seasonings, Nigerian spices, Onitsha, Milano Spices, natural spices, cooking ingredients, jollof seasoning">
+    <meta name="author" content="Milano Spices">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Milano Spices - Premium Natural Spices">
+    <meta property="og:description" content="Discover our handcrafted collection of premium spices and seasonings. Made with love in Nigeria.">
+    <meta property="og:image" content="https://milanospices.com/images/main image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Milano Spices Collection - Premium Natural Spices and Seasonings">
+    <meta property="og:url" content="https://milanospices.com">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Milano Spices">
+    <meta property="og:locale" content="en_NG">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Milano Spices - Premium Natural Spices">
+    <meta name="twitter:description" content="Discover our handcrafted collection of premium spices and seasonings. Made with love in Nigeria.">
+    <meta name="twitter:image" content="images/supreme products.jfif">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://milanospices.com">
+
+    <!-- CSS Links -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/social.css">
+    <link rel="stylesheet" href="css/newsletter.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/mobile-enhancements.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Milano Spices",
+      "image": "images/supreme products.jfif",
+      "description": "Premium quality natural spices and seasonings made in Nigeria",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Onitsha",
+        "addressLocality": "Onitsha",
+        "addressRegion": "Anambra State",
+        "addressCountry": "NG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "6.1367",
+        "longitude": "6.7833"
+      },
+      "url": "https://milanospices.com",
+      "telephone": "+2349045499950",
+      "priceRange": "₦₦-₦₦₦",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
+
+    <!-- Mobile-specific meta tags -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <!-- Google Analytics GA4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      
+      // Configure GA4 with additional settings
+      gtag('config', 'G-XXXXXXXX', {
+        'send_page_view': true,
+        'page_title': document.title,
+        'page_location': window.location.href,
+        'cookie_domain': 'milanospices.com',
+        'cookie_flags': 'SameSite=None;Secure',
+        'custom_map': {
+          'dimension1': 'user_type',
+          'dimension2': 'page_category'
+        }
+      });
+
+      // Track user engagement
+      document.addEventListener('DOMContentLoaded', function() {
+        // Track scroll depth
+        let maxScroll = 0;
+        window.addEventListener('scroll', function() {
+          const scrollPercent = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight * 100;
+          if (scrollPercent > maxScroll) {
+            maxScroll = scrollPercent;
+            if (maxScroll >= 25 && maxScroll < 30) gtag('event', 'scroll_depth', {'depth': '25%'});
+            if (maxScroll >= 50 && maxScroll < 55) gtag('event', 'scroll_depth', {'depth': '50%'});
+            if (maxScroll >= 75 && maxScroll < 80) gtag('event', 'scroll_depth', {'depth': '75%'});
+            if (maxScroll >= 90) gtag('event', 'scroll_depth', {'depth': '90%'});
+          }
+        });
+
+        // Track outbound links
+        document.querySelectorAll('a[href^="http"]').forEach(link => {
+          link.addEventListener('click', function(e) {
+            gtag('event', 'outbound_link', {
+              'destination': this.href,
+              'link_text': this.innerText
+            });
+          });
+        });
+      });
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-spice fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Milano Spices</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero vh-100 d-flex align-items-center text-center text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-3 fw-bold mb-4">Bringing Flavor & Freshness to Every Meal</h1>
+                    <p class="lead mb-4">Milano Spices</p>
+                    <a href="products.html" class="btn btn-primary btn-lg rounded-pill px-5 py-3">Explore Spices</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-4">Welcome to Milano Spices</h2>
+                    <p class="lead">Discover our handcrafted collection of premium spices, sourced from the finest growers around the world. We take pride in delivering authentic flavors that transform your everyday cooking into culinary masterpieces.</p>
+                </div>
+            </div>
+            <div class="row mt-5 justify-content-center">
+                <div class="col-lg-10">
+                    <div class="spice-carousel">
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="taste-card" data-aos="fade-up" data-aos-delay="100">
+                                    <div class="taste-icon">
+                                        <i class="fas fa-fire"></i>
+                                    </div>
+                                    <h3>Bold Flavors</h3>
+                                    <p>Experience the intensity of perfectly balanced spices</p>
+                                    <div class="taste-meter">
+                                        <div class="taste-progress" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="taste-card" data-aos="fade-up" data-aos-delay="200">
+                                    <div class="taste-icon">
+                                        <i class="fas fa-seedling"></i>
+                                    </div>
+                                    <h3>Natural Freshness</h3>
+                                    <p>Pure ingredients for authentic taste</p>
+                                    <div class="taste-meter">
+                                        <div class="taste-progress" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="taste-card" data-aos="fade-up" data-aos-delay="300">
+                                    <div class="taste-icon">
+                                        <i class="fas fa-mortar-pestle"></i>
+                                    </div>
+                                    <h3>Traditional Blend</h3>
+                                    <p>Time-tested recipes with modern twist</p>
+                                    <div class="taste-meter">
+                                        <div class="taste-progress" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products py-5">
+        <div class="container">
+            <h2 class="display-6 text-center mb-5">Our Featured Spices</h2>
+            <div class="row g-4" id="product-grid">
+                <!-- Product cards will be added via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Spice Pairing Guide -->
+    <section class="spice-pairing py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center display-6 mb-5">Spice Pairing Guide</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="pairing-card" data-aos="zoom-in">
+                        <div class="pairing-icon">
+                            <i class="fas fa-drumstick-bite"></i>
+                        </div>
+                        <h4>Meats</h4>
+                        <ul class="pairing-list">
+                            <li><span>Chicken:</span> Curry Powder, Thyme</li>
+                            <li><span>Beef:</span> Black Pepper, Garlic</li>
+                            <li><span>Fish:</span> White Pepper, Herbs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="pairing-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="pairing-icon">
+                            <i class="fas fa-carrot"></i>
+                        </div>
+                        <h4>Vegetables</h4>
+                        <ul class="pairing-list">
+                            <li><span>Root Veggies:</span> Nutmeg, Thyme</li>
+                            <li><span>Leafy Greens:</span> Garlic, Onion</li>
+                            <li><span>Tomatoes:</span> Basil, Oregano</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="pairing-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="pairing-icon">
+                            <i class="fas fa-bread-slice"></i>
+                        </div>
+                        <h4>Grains</h4>
+                        <ul class="pairing-list">
+                            <li><span>Rice:</span> Jollof Spice, Curry</li>
+                            <li><span>Pasta:</span> Mixed Herbs, Pepper</li>
+                            <li><span>Couscous:</span> Cumin, Paprika</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="pairing-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="pairing-icon">
+                            <i class="fas fa-mortar-pestle"></i>
+                        </div>
+                        <h4>Sauces</h4>
+                        <ul class="pairing-list">
+                            <li><span>Tomato:</span> Mixed Herbs, Thyme</li>
+                            <li><span>Cream:</span> White Pepper, Nutmeg</li>
+                            <li><span>Stews:</span> Bay Leaves, Curry</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal Recipes -->
+    <section class="seasonal-recipes py-5">
+        <div class="container">
+            <h2 class="text-center display-6 mb-3">Seasonal Recipes</h2>
+            <p class="text-center mb-5">Discover perfect recipes for every season</p>
+            <div class="season-tabs">
+                <ul class="nav nav-pills mb-4 justify-content-center" id="seasonTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#current">Current Season</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#upcoming">Coming Soon</button>
+                    </li>
+                </ul>
+                <div class="tab-content" id="seasonTabContent">
+                    <div class="tab-pane fade show active" id="current">
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="season-recipe-card" data-aos="fade-right">
+                                    <div class="season-recipe-image">
+                                        <img src="images/supreme products.jfif" alt="Holiday Spice Blend">
+                                        <span class="season-tag">Featured</span>
+                                    </div>
+                                    <div class="season-recipe-content">
+                                        <h4>Holiday Special Blend</h4>
+                                        <p>Perfect for your festive cooking needs</p>
+                                        <div class="season-recipe-meta">
+                                            <span><i class="fas fa-users"></i> Serves 6-8</span>
+                                            <span><i class="fas fa-clock"></i> 45 mins</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="season-recipe-card" data-aos="fade-left">
+                                    <div class="season-recipe-image">
+                                        <img src="images/Spicity Jollof and Fried rice spices 10g.jfif" alt="Festive Rice">
+                                        <span class="season-tag">Popular</span>
+                                    </div>
+                                    <div class="season-recipe-content">
+                                        <h4>Festive Special Rice</h4>
+                                        <p>A perfect blend for your holiday rice dishes</p>
+                                        <div class="season-recipe-meta">
+                                            <span><i class="fas fa-users"></i> Serves 8-10</span>
+                                            <span><i class="fas fa-clock"></i> 60 mins</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="upcoming">
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="season-recipe-card coming-soon">
+                                    <div class="season-recipe-image">
+                                        <img src="images/steak seasoning.jfif" alt="BBQ Season">
+                                        <span class="season-tag">Coming Soon</span>
+                                    </div>
+                                    <div class="season-recipe-content">
+                                        <h4>BBQ Season Special</h4>
+                                        <p>Get ready for the ultimate grilling experience</p>
+                                        <div class="season-recipe-meta">
+                                            <span><i class="fas fa-calendar"></i> Available Next Season</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Inspiration Section -->
+    <section class="recipes py-5">
+        <div class="container">
+            <h2 class="text-center display-6 mb-5">Cooking Inspiration</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="recipe-card" data-aos="flip-left">
+                        <div class="recipe-image">
+                            <img src="images/Spicity Jollof and Fried rice spices 10g.jfif" alt="Jollof Rice" class="img-fluid">
+                            <div class="recipe-overlay">
+                                <span class="recipe-tag">Popular</span>
+                            </div>
+                        </div>
+                        <div class="recipe-content">
+                            <h4>Perfect Jollof Rice</h4>
+                            <p>Master the art of cooking Nigeria's favorite dish with our premium spice blend.</p>
+                            <div class="recipe-meta">
+                                <span><i class="far fa-clock"></i> 45 mins</span>
+                                <span><i class="fas fa-fire"></i> Medium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="recipe-card" data-aos="flip-left" data-aos-delay="100">
+                        <div class="recipe-image">
+                            <img src="images/Gino Curry Powder.jfif" alt="Curry" class="img-fluid">
+                            <div class="recipe-overlay">
+                                <span class="recipe-tag">New</span>
+                            </div>
+                        </div>
+                        <div class="recipe-content">
+                            <h4>Rich Curry Sauce</h4>
+                            <p>Create restaurant-style curry dishes with our aromatic curry powder.</p>
+                            <div class="recipe-meta">
+                                <span><i class="far fa-clock"></i> 30 mins</span>
+                                <span><i class="fas fa-fire"></i> Mild</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="recipe-card" data-aos="flip-left" data-aos-delay="200">
+                        <div class="recipe-image">
+                            <img src="images/steak seasoning.jfif" alt="Steak" class="img-fluid">
+                            <div class="recipe-overlay">
+                                <span class="recipe-tag">Chef's Choice</span>
+                            </div>
+                        </div>
+                        <div class="recipe-content">
+                            <h4>Perfect Steak Seasoning</h4>
+                            <p>Elevate your grilled meats with our signature steak seasoning blend.</p>
+                            <div class="recipe-meta">
+                                <span><i class="far fa-clock"></i> 20 mins</span>
+                                <span><i class="fas fa-fire"></i> Bold</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cooking Tips Section -->
+    <section class="cooking-tips py-5">
+        <div class="container">
+            <h2 class="text-center display-6 mb-5">Pro Cooking Tips</h2>
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-temperature-high"></i>
+                        </div>
+                        <h4>Temperature Matters</h4>
+                        <p>Toast your spices on low heat before using to release maximum flavor.</p>
+                        <div class="tip-action">
+                            <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Timing is Key</h4>
+                        <p>Add ground spices at the end of cooking to preserve their flavor.</p>
+                        <div class="tip-action">
+                            <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h4>Perfect Balance</h4>
+                        <p>Start with less and add more gradually to achieve the perfect taste.</p>
+                        <div class="tip-action">
+                            <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flavor Profile Explorer -->
+    <section class="flavor-explorer py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center display-6 mb-5">Explore Flavor Profiles</h2>
+            <div class="flavor-wheel" data-aos="zoom-in">
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="flavor-card spicy">
+                            <div class="flavor-icon">
+                                <i class="fas fa-pepper-hot"></i>
+                            </div>
+                            <h4>Spicy</h4>
+                            <div class="flavor-intensity">
+                                <div class="intensity-dots">
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                            <p>Bold and fiery flavors that add heat to your dishes</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="flavor-card aromatic">
+                            <div class="flavor-icon">
+                                <i class="fas fa-spa"></i>
+                            </div>
+                            <h4>Aromatic</h4>
+                            <div class="flavor-intensity">
+                                <div class="intensity-dots">
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                            <p>Rich fragrances that enhance your cooking experience</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="flavor-card savory">
+                            <div class="flavor-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h4>Savory</h4>
+                            <div class="flavor-intensity">
+                                <div class="intensity-dots">
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                </div>
+                            </div>
+                            <p>Deep, complex flavors for hearty dishes</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="flavor-card sweet">
+                            <div class="flavor-icon">
+                                <i class="fas fa-cookie"></i>
+                            </div>
+                            <h4>Sweet</h4>
+                            <div class="flavor-intensity">
+                                <div class="intensity-dots">
+                                    <span class="active"></span>
+                                    <span class="active"></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                            <p>Subtle sweetness to balance your recipes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter bg-light py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Stay Updated with Our Latest Products</h3>
+                    <form class="row g-3 justify-content-center">
+                        <div class="col-8">
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                        </div>
+                        <div class="col-auto">
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="bg-light py-5" data-aos="fade-up">
+        <div class="container">
+            <h2 class="text-center mb-5">Join Our Growing Community</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="card border-0 bg-transparent">
+                        <div class="card-body">
+                            <i class="fab fa-instagram fa-3x text-primary mb-3"></i>
+                            <h3 class="h4 mb-2">10K+</h3>
+                            <p class="text-muted">Instagram Followers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="card border-0 bg-transparent">
+                        <div class="card-body">
+                            <i class="fab fa-facebook fa-3x text-primary mb-3"></i>
+                            <h3 class="h4 mb-2">15K+</h3>
+                            <p class="text-muted">Facebook Community</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 bg-transparent">
+                        <div class="card-body">
+                            <i class="fab fa-tiktok fa-3x text-primary mb-3"></i>
+                            <h3 class="h4 mb-2">20K+</h3>
+                            <p class="text-muted">TikTok Followers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <p class="lead mb-4">Join our vibrant community and stay updated with the latest recipes, cooking tips, and special offers!</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="https://instagram.com/milanospices" class="btn btn-outline-primary" target="_blank">
+                        <i class="fab fa-instagram me-2"></i>Follow on Instagram
+                    </a>
+                    <a href="https://facebook.com/milanospices" class="btn btn-outline-primary" target="_blank">
+                        <i class="fab fa-facebook me-2"></i>Like on Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-3">
+                    <h3 class="h5 mb-3">Milano Spices</h3>
+                    <p class="mb-3">Crafted with love & flavor</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/milanospices" class="text-white me-3" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram fa-lg"></i>
+                        </a>
+                        <a href="https://facebook.com/milanospices" class="text-white me-3" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook fa-lg"></i>
+                        </a>
+                        <a href="https://twitter.com/milanospices" class="text-white me-3" target="_blank" aria-label="Twitter">
+                            <i class="fab fa-twitter fa-lg"></i>
+                        </a>
+                        <a href="https://tiktok.com/@milanospices" class="text-white me-3" target="_blank" aria-label="TikTok">
+                            <i class="fab fa-tiktok fa-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="products.html" class="text-white text-decoration-none mb-2 d-block">Our Products</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none mb-2 d-block">About Us</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none mb-2 d-block">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="mb-3">Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> +2349045499950</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> Onitsha, Anambra State</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> info@milanospices.com</li>
+                        <li><a href="https://wa.me/2349045499950" class="text-white text-decoration-none" target="_blank">
+                            <i class="fab fa-whatsapp me-2"></i> Chat on WhatsApp
+                        </a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="mb-3">Share & Connect</h5>
+                    <div class="share-buttons mb-4">
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-outline-light btn-sm" onclick="shareOnFacebook()">
+                                <i class="fas fa-share me-2"></i>Share on Facebook
+                            </button>
+                            <button class="btn btn-outline-light btn-sm" onclick="shareOnTwitter()">
+                                <i class="fab fa-twitter me-2"></i>Tweet
+                            </button>
+                            <button class="btn btn-outline-light btn-sm" onclick="shareOnWhatsApp()">
+                                <i class="fab fa-whatsapp me-2"></i>Share on WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                    <form id="newsletterForm" onsubmit="return subscribeNewsletter(event)">
+                        <h5 class="mb-3">Newsletter</h5>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                            <button class="btn btn-primary" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col text-center">
+                    <p class="mb-0">&copy; 2025 Milano Spices. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="btn btn-primary rounded-circle" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

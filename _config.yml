@@ -1,0 +1,19 @@
+name: Milano Spices
+description: Premium Natural Spices in Onitsha, Nigeria
+
+# GitHub Pages settings
+url: username.github.io
+baseurl: /milano-spices
+
+# Build settings
+markdown: kramdown
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .git
+
+# Custom settings
+timezone: Africa/Lagos
+encoding: utf-8
