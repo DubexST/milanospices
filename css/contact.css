@@ -1,33 +1,78 @@
-/* Contact Page Styles */
+/* Modern Contact Page Styles */
+
+/* Navbar Styles */
+.navbar-glass {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .brand-text {
+    font-weight: 700;
+    background: linear-gradient(45deg, #e65c00, #f9d423);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.5rem;
+}
+
+.navbar .nav-link {
+    color: #333;
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem 0;
+    margin: 0 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(45deg, #e65c00, #f9d423);
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+    width: 100%;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #e65c00;
+}
+
+/* Contact Section Styles */
 .contact-section {
     background-color: #f8f9fa;
-    min-height: 80vh;
+    min-height: calc(100vh - 76px);
     padding-top: 2rem;
 }
 
-.contact-info-card, .contact-form-card {
-    background: #fff;
+.contact-card {
+    background: white;
     border-radius: 16px;
     padding: 2rem;
-    height: 100%;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
     transition: transform 0.3s ease;
 }
 
-.contact-info-card:hover, .contact-form-card:hover {
+.contact-card:hover {
     transform: translateY(-5px);
 }
 
-.contact-item {
+.contact-info-item {
     display: flex;
-    align-items: flex-start;
-    gap: 1.5rem;
-    padding: 1rem 0;
+    align-items: center;
+    margin-bottom: 1.5rem;
 }
 
 .contact-icon {
-    width: 45px;
-    height: 45px;
+    width: 40px;
+    height: 40px;
     background: #f8f9fa;
     border-radius: 50%;
     display: flex;
